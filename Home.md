@@ -1,1 +1,1 @@
-Welcome to the pxlite-wiki wiki!
+Welcome to PxLite gadget wiki!
