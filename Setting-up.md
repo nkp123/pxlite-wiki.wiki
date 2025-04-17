@@ -1,0 +1,1 @@
+This section provides information about initial steps that are necessary for configuring the device.
